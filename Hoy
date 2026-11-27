@@ -1,0 +1,337 @@
+#EXTM3U
+#EXTINF:-1, SULA TV
+https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8
+#EXTINF:-1, VTV
+http://138.59.177.78:9999/play/a00b/index.m3u8
+#EXTINF:-1, TSI 
+http://45.68.35.219:7002/play/a01t/index.m3u8
+#EXTINF:-1, TELECADENA 
+http://45.68.35.219:7002/play/a01s/index.m3u8
+#EXTINF:-1, CANAL 5
+http://45.68.35.219:7003/play/a01r/index.m3u8
+#EXTINF:-1, CANAL 6
+http://45.68.35.219:7003/play/a02b/index.m3u8
+#EXTINF:-1, HCH
+http://45.68.35.219:7003/play/a02v/index.m3u8
+#EXTINF:-1, CANAL 8
+http://168.196.127.137:6001/play/a03i/index.m3u8
+#EXTINF:-1, TELEPAIS
+http://168.228.44.241:9997/play/a04k/index.m3u8
+#EXTINF:-1, TEN CANAL 10
+http://45.68.35.219:7002/play/a02t/index.m3u8
+#EXTINF:-1, CANAL 11
+http://45.68.35.219:7003/play/a02s/index.m3u8
+#EXTINF:-1, UNE TV
+http://168.228.44.241:9997/play/a041/index.m3u8
+#EXTINF:-1, ICN 
+https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
+#EXTINF:-1,  EDN TV
+https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
+#EXTINF:-1, GO TV
+http://138.59.177.78:9999/play/a0g3/index.m3u8
+#EXTINF:-1, AZTECA HONDURAS 
+http://168.228.44.241:9997/play/a02k/index.m3u8
+#EXTINF:-1, TELECEIBA
+http://138.59.177.78:9999/play/a09y/index.m3u8
+#EXTINF:-1, SPDH
+http://168.228.44.241:9997/play/a07e/index.m3u8
+#EXTINF:-1, TV CENTRO 
+https://cloud2.streaminglivehd.com:1936/8004/8004/chunklist_w285446440.m3u8
+#EXTINF:-1, A T V
+http://45.166.93.156:9999/play/a009/index.m3u8
+#EXTINF:-1, BARAVISION
+http://45.68.35.219:7002/play/a009/index.m3u8
+#EXTINF:-1, CANAL 34
+http://45.68.35.219:7003/play/a02p/index.m3u8
+#EXTINF:-1, GUATEVISION
+http://138.59.177.78:9999/play/a08w/index.m3u8
+#EXTINF:-1, CANAL 3 GUATEMALA 
+http://181.78.106.127:5000/play/ca010/index.m3u8
+#EXTINF:-1, CANAL 4 SALVADOR 
+http://45.68.35.219:7003/play/a01u/index.m3u8
+#EXTINF:-1, TELETICA
+http://45.68.35.219:7002/play/a01b/index.m3u8
+#EXTINF:-1, CANAL 11 GUATEMALA 
+http://181.78.106.127:5000/play/ca003/index.m3u8
+#EXTINF:-1, CANAL 6 NICARAGUA 
+http://181.78.106.127:5000/play/a0s2/index.m3u8
+#EXTINF:-1, CANAL 7 GUATEMALA 
+http://45.68.35.219:7003/play/a00n/index.m3u8
+#EXTINF:-1, RPC PANAMÁ 
+http://181.78.121.15:8000/play/a00j/index.m3u8
+#EXTINF:-1, TVMAX PANAMÁ 
+http://181.78.121.15:8000/play/a00i/index.m3u8
+#EXTINF:-1, TELEMETRO PANAMÁ 
+http://181.78.121.15:8000/play/a001/index.m3u8
+#EXTINF:-1, UNIVISION
+http://138.59.177.78:9999/play/a03c/index.m3u8
+#EXTINF:-1, UNIVISION 23
+http://168.228.44.241:9997/play/a09d/index.m3u8
+#EXTINF:-1, UNIMAS 
+http://168.228.44.241:9997/play/a09e/index.m3u8
+#EXTINF:-1, TELEMUNDO 
+http://45.68.35.219:7002/play/a00p/index.m3u8
+#EXTINF:-1,CANAL 5 MX 
+http://138.59.177.78:9999/play/a006/index.m3u8
+#EXTINF:-1, AZTECA 7    
+http://138.59.177.78:9999/play/a09s/index.m3u8
+#EXTINF:-1, AZTECA GUATE 
+http://168.196.127.137:6001/play/a075/index.m3u8
+#EXTINF:-1, CLARO CINEMA
+http://45.188.229.33:8000/play/a0wb/index.m3u8
+#EXTINF:-1, HBO MUNDI
+http://45.188.229.33:8000/play/a0x6/index.m3u8
+#EXTINF:-1, DE PELÍCULA
+http://205.235.6.29:8000/play/a0z7/index.m3u8
+#EXTINF:-1, STUDIO UNIVERSAL 
+http://138.59.177.78:9999/play/a0kx/index.m3u8
+#EXTINF:-1, MEGA CHILE
+http://45.188.229.33:8000/play/a13b/index.m3u8
+#EXTINF:-1, OROMAR ECUADOR 
+http://45.188.229.33:8000/play/a1ki/index.m3u8
+#EXTINF:-1, GLOBAL TV
+http://38.226.49.253:8000/play/a04g/index.m3u8
+#EXTINF:-1, PANAMERICANA PERU
+http://45.188.229.33:8000/play/a0wy/index.m3u8
+#EXTINF:-1, TELEAMAZONAS
+http://205.235.6.29:8000/play/a0yd/index.m3u8
+#EXTINF:-1, CNÑ ESPAÑOL 
+http://45.68.35.219:7003/play/a005/index.m3u8
+#EXTINF:-1, FRANCE 24
+http://138.59.177.78:9999/play/a0a9/index.m3u8
+#EXTINF:-1, NOTICIAS 24 
+https://stream1.bitred.cl/ntn24/index.m3u8
+#EXTINF:-1, AMERICA TeVe
+https://live.gideo.video/americateve2/master.m3u8
+#EXTINF:-1, LAMIL TV
+https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
+#EXTINF:-1, BEST CLÁSICOS 
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+#EXTINF:-1, FOX HN
+http://45.68.35.219:7002/play/a01v/index.m3u8
+#EXTINF:-1, FOX GUATEMALA 
+http://186.33.25.234:8125/play/a0e5 
+#EXTINF:-1, FOX PLUS +
+http://45.166.93.156:9999/play/a008/index.m3u8
+#EXTINF:-1, DEPORTES TVC 
+http://138.59.177.78:9999/play/a0h7/index.m3u8
+#EXTINF:-1, SKY LA LIGA 
+http://138.59.177.78:9999/play/a08c
+#EXTINF:-1, ESPN 
+http://45.68.35.219:7002/play/a02x/index.m3u8
+#EXTINF:-1, ESPN CENTROAMÉRICA 
+http://45.68.35.219:7003/play/a01x/index.m3u8
+#EXTINF:-1, ESPN 2
+http://45.68.35.219:7002/play/a031/index.m3u8
+#EXTINF:-1, ESPN 2 CENTROAMÉRICA 
+http://45.68.35.219:7002/play/a023/index.m3u8
+#EXTINF:-1, ESPN 3
+http://45.68.35.219:7002/play/a033/index.m3u8
+#EXTINF:-1, ESPN 3 CENTROAMÉRICA 
+http://138.59.177.78:9999/play/a0lv/index.m3u8
+#EXTINF:-1, ESPN 4
+http://181.78.84.78:8910/play/a016
+#EXTINF:-1, ESPN 4 CENTROAMÉRICA 
+http://45.68.35.219:7002/play/a029/index.m3u8
+#EXTINF:-1, ESPN 5
+http://45.188.229.33:8000/play/a1jy/index.m3u8
+#EXTINF:-1, ESPN 6
+http://45.188.229.33:8000/play/a191/index.m3u8
+#EXTINF:-1, ESPN 6 CENTROAMÉRICA 
+http://45.68.35.219:7002/play/a026/index.m3u8
+#EXTINF:-1, ESPN 7
+http://45.188.229.33:8000/play/a1ey/index.m3u8
+#EXTINF:-1, TUDN
+http://138.59.177.78:9999/play/a07z/index.m3u8
+#EXTINF:-1, TUDN USA
+https://tx2.nexgen.bz:4000/TUDN/playlist.m3u8
+#EXTINF:-1, FOX SPORT 
+http://45.188.229.33:8000/play/a1cp/index.m3u8
+#EXTINF:-1, FOX SPORT 2 
+http://45.188.229.33:8000/play/a1ae/index.m3u8
+#EXTINF:-1, F U T V
+http://45.68.35.219:7002/play/a027/index.m3u8
+#EXTINF:-1, BEINSPORT XTRA Ñ 
+https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1, BEINSPORT  INGLÉS 
+http://27.124.71.27/beIN_Sports_1/index.m3u8
+#EXTINF:-1, BEINSPORT 2 INGLÉS 
+http://27.124.71.27/beIN_Sports_2/index.m3u8
+#EXTINF:-1, BEINSPORT 3 INGLÉS 
+http://27.124.71.27/beIN_Sports_3/index.m3u8
+#EXTINF:-1, AZTECA DEPORTES 
+http://168.196.127.137:6001/play/a09i/index.m3u8
+#EXTINF:-1, TV2 SPORT 
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1, FS1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1, FS2
+https://tvsen7.aynascope.net/foxsports2/index.m3u8
+#EXTINF:-1, CANAL+SPORT CHEQUIA
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
+#EXTINF:-1, CANAL+SPORT 2 CHEQUIA
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
+#EXTINF:-1, CLARO SPORT
+http://45.70.168.162/play/a029/index.m3u8
+#EXTINF:-1, CLARO SPORT 2
+http://138.59.177.78:9999/play/a09t/index.m3u8
+#EXTINF:-1, DIRECTV SPORT 
+http://45.224.96.220:18000/play/a0aa/index.m3u8
+#EXTINF:-1, DIRECTV SPORT 2
+http://45.188.229.33:8000/play/a1ix/index.m3u8
+#EXTINF:-1, WIN SPORT 
+http://181.78.84.78:8910/play/a0gr/index.m3u8
+#EXTINF:-1, T Y C SPORT 
+http://186.148.196.82:8001/play/a0ar
+#EXTINF:-1, FUBO SPORT USA
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1, SPORT5 ISRAEL 
+https://rgelive.akamaized.net/hls/live/2043095/live3/playlist.m3u8
+#EXTINF:-1, EVENTO 1
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
+#EXTINF:-1, EVENTO 2
+https://live77cdn2.antenaplay.ro/live2_sdi09/live2_sdi09_2600k.m3u8
+#EXTINF:-1, EVENTO 3
+https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07_3500k.m3u8
+https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8
+#EXTINF:-1, EVENTO CONCACAF
+https://dto4p9su9kcif.cloudfront.net/out/v1/45b4d7be5ac64a83bdfdca7b683b40b5/index.m3u8
+#EXTINF:-1, EVENTO CONCACAF
+https://d29uu6lcvq8u18.cloudfront.net/out/v1/0fc428527c0b4981900340462bc9e390/index.m3u8
+#EXTINF:-1, EVENTO CONCACAF
+https://d2cozakhtdw466.cloudfront.net/out/v1/0310eeeafd9a491796b23aec39fad1c4/index.m3u8
+#EXTINF:-1, CANAL DE PRUEBA
+http://45.5.118.152:8000/play/a08d/index.m3u8
+#EXTINF:-1, GEN PARAGUAY 
+http://190.128.214.97:64333/play/a001/index.m3u8
+#EXTINF:-1, LATINA TV PERÚ 
+http://45.188.229.33:8000/play/a0v2/index.m3u8
+#EXTINF:-1, REPRETEL 6
+http://168.196.127.137:6001/play/a06f/index.m3u8
+#EXTINF:-1, MULTICINEMA
+http://45.171.64.30:6060/play/a05q/index.m3u8
+#EXTINF:-1, T V C
+http://205.235.6.29:8000/play/a0yh/index.m3u8
+#EXTINF:-1, GAVIOTA TV
+https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
+#EXTINF:-1, AME47 TV
+https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
+#EXTINF:-1, MI TV
+https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
+#EXTINF:-1, ATV PERÚ 
+http://190.93.224.42/ATV/index.m3u8
+#EXTINF:-1, ANTENA SUR
+https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8
+#EXTINF:-1, ORBIT TV
+https://edge.essastream.com/orbittv/index.m3u8
+#EXTINF:-1, NITRO TV
+http://205.235.6.29:8000/play/a0xw/index.m3u8
+#EXTINF:-1, HBO FAMILY 
+http://181.78.197.59:8000/play/a07g/index.m3u8
+#EXTINF:-1, A3CINE
+http://45.68.35.219:7003/play/a00t/index.m3u8
+#EXTINF:-1, ESTRENOS
+http://38.137.192.250:8000/play/fe2s
+#EXTINF:-1, TNT
+http://45.224.96.220:18000/play/a0au/index.m3u8
+#EXTINF:-1, WARNER TV 
+http://45.68.35.219:7002/play/a00b/index.m3u8
+#EXTINF:-1, HBO 2
+http://181.78.106.127:5000/play/a0on/index.m3u8
+#EXTINF:-1, GARABITO TV
+https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
+#EXTINF:-1, HBO XTREME 
+http://45.171.64.30:6060/play/a00l/index.m3u8
+#EXTINF:-1, BARBE TV 
+https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
+#EXTINF:-1, HBO +
+http://181.78.106.127:5000/play/ca070/index.m3u8
+#EXTINF:-1, CINE 
+http://45.70.201.81:8000/play/a010/index.m3u8
+#EXTINF:-1, A&E 
+http://168.196.127.137:6001/play/a07k/index.m3u8
+#EXTINF:-1, NATGEO 
+http://45.68.35.219:7002/play/a020/index.m3u8
+#EXTINF:-1, ANIMAL PLANET 
+http://168.196.127.137:6001/play/a05o/index.m3u8
+#EXTINF:-1, DISCOVERY H&H 
+http://45.68.35.219:7002/play/a00k/index.m3u8
+#EXTINF:-1, DISCOVERY THEATER 
+http://45.188.229.33:8000/play/a133/index.m3u8
+#EXTINF:-1, DISCOVERY  WORLD
+http://138.59.177.78:9999/play/a0n3/index.m3u8
+#EXTINF:-1, DOCUMENTALES
+https://stream.haislin.com/entelevision/index.m3u8
+#EXTINF:-1, DISCOVERY ID
+http://138.59.177.78:9999/play/a0n2/index.m3u8
+#EXTINF:-1, A M C
+http://168.196.127.137:6001/play/a05c/index.m3u8
+#EXTINF:-1, CINECANAL 
+http://138.59.177.78:9999/play/a06y/index.m3u8
+#EXTINF:-1, CINEMAX 
+http://45.68.35.219:7003/play/a009/index.m3u8
+#EXTINF:-1, SPACE 
+http://181.78.84.78:8910/play/a028/index.m3u8
+#EXTINF:-1, SONY MOVIES 
+http://138.59.177.78:9999/play/a0lq/index.m3u8
+#EXTINF:-1, STAR CHANNEL 
+http://138.59.177.78:9999/play/a071/index.m3u8
+#EXTINF:-1, FX
+http://181.78.84.78:8910/play/a0dl/index.m3u8
+#EXTINF:-1, GOLDEN
+http://181.78.84.78:8910/play/a072/index.m3u8
+#EXTINF:-1, UNIVERSAL CHANNEL 
+http://138.59.177.78:9999/play/a0kz/index.m3u8
+#EXTINF:-1, GOLDEN EDGE
+http://181.78.84.78:8910/play/a071/index.m3u8
+#EXTINF:-1, PARAMOUNT+
+http://45.224.96.220:18000/play/a0cj/index.m3u8
+#EXTINF:-1, D H E
+http://45.68.35.219:7003/play/a00c/index.m3u8
+#EXTINF:-1, CLOVER TV
+http://45.188.229.33:8000/play/a1ka/index.m3u8
+#EXTINF:-1,  EUROPA EUROPA 
+http://138.59.177.78:9999/play/a0nz/index.m3u8
+#EXTINF:-1, HISTORIA
+https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
+#EXTINF:-1, HISTORY 
+http://138.59.177.78:9999/play/a083/index.m3u8
+#EXTINF:-1, EL GOURMET 
+http://138.59.177.78:9999/play/a08u/index.m3u8
+#EXTINF:-1, FOOD NETWOK 
+http://200.59.191.177:8000/play/a0k4/index.m3u8
+#EXTINF:-1, CHILEVISION 
+http://181.78.88.113:9800/play/a0al
+#EXTINF:-1, CANAL CARACOL 
+http://181.78.197.59:8000/play/a09p/index.m3u8
+#EXTINF:-1, R C N
+http://200.59.191.177:8000/play/a004/index.m3u8
+#EXTINF:-1, TELEFE ARG 
+https://canal11saltatv.unpocodeawita.workers.dev
+#EXTINF:-1, ECUAVISA
+https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
+#EXTINF:-1, UNITEL BOLIVIA 
+http://190.181.61.93:8000/play/a00n/index.m3u8
+#EXTINF:-1, TVN RD
+https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
+#EXTINF:-1, ANTENA 3
+http://168.196.127.137:6001/play/a03m/index.m3u8
+#EXTINF:-1, IMAGEN TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+#EXTINF:-1, TV CHILE
+http://181.78.197.59:8000/play/a076/index.m3u8
+#EXTINF:-1, DISTRITO COMEDIA 
+http://45.68.35.219:7003/play/a00g/index.m3u8
+#EXTINF:-1, EL CHAVO DEL 8
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, LA 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#EXTINF:-1, T V E
+http://45.68.35.219:7002/play/a00h/index.m3u8
+#EXTINF:-1, N B C
+http://45.68.35.219:7002/play/a01i/index.m3u8
+#EXTINF:-1, RAI ITALIA 
+http://138.59.177.78:9999/play/a0gf/index.m3u8
+
+
+
